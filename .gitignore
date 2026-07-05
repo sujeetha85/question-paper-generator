@@ -1,0 +1,41 @@
+# Build directories
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.exe
+*.msi
+*.spec.bak
+*.o
+*.a
+
+# Temporary files
+*.tmp
+*.log
+.pytest_cache/
+.coverage
+
+# System files
+.DS_Store
+.env
